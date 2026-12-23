@@ -4151,3 +4151,25 @@ and report what an update would improve. No code change requested.
 - [x] Record the conclusion: SDK and firmware version-lock pairwise;
       hold at v2.2.1 until the controller is flashed to >= V3.9.5,
       then re-evaluate for the UDP servo path.
+
+## Add a README with quick start and demo clip (2026-12-23)
+
+Registered as gh #142. The root README.md was empty. Layout follows
+coport-uni/LerobotUR7eAgent: demo clip and Quick start first.
+
+- [x] Write README.md: demo clip, Quick start (policy server, robot
+      client, policy switch table, score recomputation, recording
+      analysis, data collection), results, data and checkpoints,
+      hardware, setup, repository map.
+- [x] Add media/readme/fr5_valve_act_200.gif, cut from trial 1,
+      attempt 1 of outputs/evaluation/task3_act_200.webm at 4x speed.
+- [x] Verify the install command in a fresh Python 3.12 environment
+      on Linux: `pip install -e ".[async,pi,intelrealsense]" openpyxl`
+      installs 128 packages; server, client, FR5 and policy modules
+      import; claude_test/eval_score_analysis.py reproduces trials.csv
+      byte for byte. `[async,pi]` alone lacks pyrealsense2 and
+      openpyxl.
+- [x] Confirm on the Hub API that all 27 checkpoints named in the
+      client scripts and the 9 task datasets are public.
+- [ ] Not verified: loading a checkpoint on a GPU and driving the FR5
+      with the commands as written in the README.
