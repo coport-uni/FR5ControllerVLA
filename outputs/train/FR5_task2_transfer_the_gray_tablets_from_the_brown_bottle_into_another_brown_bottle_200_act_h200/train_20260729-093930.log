@@ -1,0 +1,569 @@
+INFO 2026-07-29 09:39:30 ot_train.py:217 {'batch_size': 248,
+ 'checkpoint_path': 'outputs/train/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/checkpoints/last',
+ 'cudnn_deterministic': False,
+ 'dataset': {'episodes': None,
+             'image_transforms': {'enable': False,
+                                  'max_num_transforms': 3,
+                                  'random_order': False,
+                                  'tfs': {'affine': {'kwargs': {'degrees': [-5.0,
+                                                                            5.0],
+                                                                'translate': [0.05,
+                                                                              0.05]},
+                                                     'type': 'RandomAffine',
+                                                     'weight': 1.0},
+                                          'brightness': {'kwargs': {'brightness': [0.8,
+                                                                                   1.2]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'contrast': {'kwargs': {'contrast': [0.8,
+                                                                               1.2]},
+                                                       'type': 'ColorJitter',
+                                                       'weight': 1.0},
+                                          'hue': {'kwargs': {'hue': [-0.05,
+                                                                     0.05]},
+                                                  'type': 'ColorJitter',
+                                                  'weight': 1.0},
+                                          'saturation': {'kwargs': {'saturation': [0.5,
+                                                                                   1.5]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'sharpness': {'kwargs': {'sharpness': [0.5,
+                                                                                 1.5]},
+                                                        'type': 'SharpnessJitter',
+                                                        'weight': 1.0}}},
+             'repo_id': 'coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200',
+             'revision': None,
+             'root': None,
+             'streaming': False,
+             'use_imagenet_stats': True,
+             'video_backend': 'pyav'},
+ 'env': None,
+ 'eval': {'batch_size': 50, 'n_episodes': 50, 'use_async_envs': False},
+ 'eval_freq': 20000,
+ 'job_name': 'FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200',
+ 'log_freq': 200,
+ 'num_workers': 2,
+ 'optimizer': {'betas': [0.9, 0.999],
+               'eps': 1e-08,
+               'grad_clip_norm': 10.0,
+               'lr': 4.5e-05,
+               'type': 'adamw',
+               'weight_decay': 0.0001},
+ 'output_dir': 'outputs/train/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200',
+ 'peft': None,
+ 'policy': {'chunk_size': 100,
+            'device': 'cuda',
+            'dim_feedforward': 3200,
+            'dim_model': 512,
+            'dropout': 0.1,
+            'feedforward_activation': 'relu',
+            'input_features': {'observation.images.hand': {'shape': [3,
+                                                                     480,
+                                                                     640],
+                                                           'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.images.top_left': {'shape': [3,
+                                                                         480,
+                                                                         640],
+                                                               'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.images.top_right': {'shape': [3,
+                                                                          480,
+                                                                          640],
+                                                                'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.state': {'shape': [7],
+                                                     'type': <FeatureType.STATE: 'STATE'>}},
+            'kl_weight': 10.0,
+            'latent_dim': 32,
+            'license': None,
+            'n_action_steps': 100,
+            'n_decoder_layers': 1,
+            'n_encoder_layers': 4,
+            'n_heads': 8,
+            'n_obs_steps': 1,
+            'n_vae_encoder_layers': 4,
+            'normalization_mapping': {'ACTION': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'STATE': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'VISUAL': <NormalizationMode.MEAN_STD: 'MEAN_STD'>},
+            'optimizer_lr': 4.5e-05,
+            'optimizer_lr_backbone': 4.5e-05,
+            'optimizer_weight_decay': 0.0001,
+            'output_features': {'action': {'shape': [7],
+                                           'type': <FeatureType.ACTION: 'ACTION'>}},
+            'pre_norm': False,
+            'pretrained_backbone_weights': 'ResNet18_Weights.IMAGENET1K_V1',
+            'pretrained_path': 'outputs/train/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/checkpoints/last/pretrained_model',
+            'private': None,
+            'push_to_hub': True,
+            'replace_final_stride_with_dilation': 0,
+            'repo_id': 'coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200',
+            'tags': None,
+            'temporal_ensemble_coeff': None,
+            'type': 'act',
+            'use_amp': False,
+            'use_peft': False,
+            'use_vae': True,
+            'vision_backbone': 'resnet18'},
+ 'rabc_epsilon': 1e-06,
+ 'rabc_head_mode': 'sparse',
+ 'rabc_kappa': 0.01,
+ 'rabc_progress_path': None,
+ 'rename_map': {},
+ 'resume': True,
+ 'save_checkpoint': True,
+ 'save_freq': 10000,
+ 'scheduler': None,
+ 'seed': 55,
+ 'steps': 100000,
+ 'tolerance_s': 0.1,
+ 'use_policy_training_preset': True,
+ 'use_rabc': False,
+ 'wandb': {'add_tags': True,
+           'disable_artifact': False,
+           'enable': False,
+           'entity': None,
+           'mode': None,
+           'notes': None,
+           'project': 'lerobot',
+           'run_id': None}}
+INFO 2026-07-29 09:39:30 ot_train.py:225 [1m[33mLogs will be saved locally.[0m
+INFO 2026-07-29 09:39:30 ot_train.py:241 Creating dataset
+DEBUG 2026-07-29 09:39:30 ock/_api.py:501 Attempting to acquire lock 124285017791504 on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:504 Lock 124285017791504 acquired on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ns/local.py:383 open file: /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb/dataset_info.json
+DEBUG 2026-07-29 09:39:30 ock/_api.py:541 Attempting to release lock 124285017791504 on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:545 Lock 124285017791504 released on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:501 Attempting to acquire lock 124285017878368 on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:504 Lock 124285017878368 acquired on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ns/local.py:383 open file: /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb/dataset_info.json
+DEBUG 2026-07-29 09:39:30 ock/_api.py:541 Attempting to release lock 124285017878368 on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:545 Lock 124285017878368 released on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+INFO 2026-07-29 09:39:30 eo_utils.py:108 Using video codec: libsvtav1
+DEBUG 2026-07-29 09:39:30 ock/_api.py:501 Attempting to acquire lock 124285014604592 on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:504 Lock 124285014604592 acquired on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ns/local.py:383 open file: /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb/dataset_info.json
+DEBUG 2026-07-29 09:39:30 ock/_api.py:541 Attempting to release lock 124285014604592 on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:545 Lock 124285014604592 released on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-c726437365265d99_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:501 Attempting to acquire lock 124285014380416 on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:504 Lock 124285014380416 acquired on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ns/local.py:383 open file: /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb/dataset_info.json
+DEBUG 2026-07-29 09:39:30 ock/_api.py:541 Attempting to release lock 124285014380416 on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:545 Lock 124285014380416 released on /root/.cache/huggingface/datasets/parquet/default-c726437365265d99/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:501 Attempting to acquire lock 124285014382336 on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-73f397ed9807d048_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:504 Lock 124285014382336 acquired on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-73f397ed9807d048_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ns/local.py:383 open file: /root/.cache/huggingface/datasets/parquet/default-73f397ed9807d048/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb/dataset_info.json
+DEBUG 2026-07-29 09:39:30 ock/_api.py:541 Attempting to release lock 124285014382336 on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-73f397ed9807d048_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:545 Lock 124285014382336 released on /root/.cache/huggingface/datasets/_root_.cache_huggingface_datasets_parquet_default-73f397ed9807d048_0.0.0_ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:501 Attempting to acquire lock 124285010500624 on /root/.cache/huggingface/datasets/parquet/default-73f397ed9807d048/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:504 Lock 124285010500624 acquired on /root/.cache/huggingface/datasets/parquet/default-73f397ed9807d048/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ns/local.py:383 open file: /root/.cache/huggingface/datasets/parquet/default-73f397ed9807d048/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb/dataset_info.json
+DEBUG 2026-07-29 09:39:30 ock/_api.py:541 Attempting to release lock 124285010500624 on /root/.cache/huggingface/datasets/parquet/default-73f397ed9807d048/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+DEBUG 2026-07-29 09:39:30 ock/_api.py:545 Lock 124285010500624 released on /root/.cache/huggingface/datasets/parquet/default-73f397ed9807d048/0.0.0/ec3958b52035e87929642b609b5a781870321434b151a14fbe8fd5a26ff494bb_builder.lock
+INFO 2026-07-29 09:39:31 ot_train.py:259 Creating policy
+INFO 2026-07-29 09:39:32 ot_train.py:314 Creating optimizer and scheduler
+INFO 2026-07-29 09:39:32 ot_train.py:349 [1m[33mOutput dir:[0m outputs/train/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200
+INFO 2026-07-29 09:39:32 ot_train.py:356 cfg.steps=100000 (100K)
+INFO 2026-07-29 09:39:32 ot_train.py:357 dataset.num_frames=293120 (293K)
+INFO 2026-07-29 09:39:32 ot_train.py:358 dataset.num_episodes=200
+INFO 2026-07-29 09:39:32 ot_train.py:361 Effective batch size: 248 x 2 = 496
+INFO 2026-07-29 09:39:32 ot_train.py:362 num_learnable_params=51599239 (52M)
+INFO 2026-07-29 09:39:32 ot_train.py:363 num_total_params=51599239 (52M)
+INFO 2026-07-29 09:39:32 ot_train.py:427 Start offline training on a fixed dataset, with effective batch size: 496
+INFO 2026-07-29 09:56:20 ot_train.py:459 step:60K smpl:30M ep:20K epch:101.87 loss:0.019 grdn:1.978 lr:4.5e-05 updt_s:0.952 data_s:4.086
+INFO 2026-07-29 10:12:41 ot_train.py:459 step:60K smpl:30M ep:20K epch:102.21 loss:0.023 grdn:2.073 lr:4.5e-05 updt_s:0.724 data_s:4.177
+INFO 2026-07-29 10:29:01 ot_train.py:459 step:61K smpl:30M ep:21K epch:102.54 loss:0.011 grdn:1.779 lr:4.5e-05 updt_s:0.701 data_s:4.197
+INFO 2026-07-29 10:46:01 ot_train.py:459 step:61K smpl:30M ep:21K epch:102.88 loss:0.003 grdn:1.716 lr:4.5e-05 updt_s:0.718 data_s:4.382
+INFO 2026-07-29 11:02:02 ot_train.py:459 step:61K smpl:30M ep:21K epch:103.22 loss:0.012 grdn:1.876 lr:4.5e-05 updt_s:0.770 data_s:4.032
+INFO 2026-07-29 11:18:15 ot_train.py:459 step:61K smpl:30M ep:21K epch:103.56 loss:0.021 grdn:1.951 lr:4.5e-05 updt_s:0.798 data_s:4.066
+INFO 2026-07-29 11:34:21 ot_train.py:459 step:61K smpl:30M ep:21K epch:103.90 loss:0.010 grdn:1.801 lr:4.5e-05 updt_s:1.862 data_s:2.965
+INFO 2026-07-29 11:50:25 ot_train.py:459 step:62K smpl:31M ep:21K epch:104.24 loss:0.006 grdn:1.823 lr:4.5e-05 updt_s:1.066 data_s:3.756
+INFO 2026-07-29 12:06:33 ot_train.py:459 step:62K smpl:31M ep:21K epch:104.57 loss:0.018 grdn:1.960 lr:4.5e-05 updt_s:3.033 data_s:1.805
+INFO 2026-07-29 12:23:04 ot_train.py:459 step:62K smpl:31M ep:21K epch:104.91 loss:0.010 grdn:1.885 lr:4.5e-05 updt_s:4.417 data_s:0.533
+INFO 2026-07-29 12:39:02 ot_train.py:459 step:62K smpl:31M ep:21K epch:105.25 loss:0.013 grdn:1.937 lr:4.5e-05 updt_s:4.680 data_s:0.108
+INFO 2026-07-29 12:55:23 ot_train.py:459 step:62K smpl:31M ep:21K epch:105.59 loss:0.018 grdn:1.962 lr:4.5e-05 updt_s:1.742 data_s:3.159
+INFO 2026-07-29 13:12:29 ot_train.py:459 step:63K smpl:31M ep:21K epch:105.93 loss:0.018 grdn:2.017 lr:4.5e-05 updt_s:0.709 data_s:4.422
+INFO 2026-07-29 13:29:08 ot_train.py:459 step:63K smpl:31M ep:21K epch:106.27 loss:0.016 grdn:1.968 lr:4.5e-05 updt_s:4.517 data_s:0.472
+INFO 2026-07-29 13:45:46 ot_train.py:459 step:63K smpl:31M ep:21K epch:106.60 loss:0.021 grdn:2.026 lr:4.5e-05 updt_s:4.023 data_s:0.966
+INFO 2026-07-29 14:02:20 ot_train.py:459 step:63K smpl:31M ep:21K epch:106.94 loss:0.016 grdn:2.012 lr:4.5e-05 updt_s:1.638 data_s:3.332
+INFO 2026-07-29 14:18:28 ot_train.py:459 step:63K smpl:31M ep:21K epch:107.28 loss:0.015 grdn:1.963 lr:4.5e-05 updt_s:0.592 data_s:4.243
+INFO 2026-07-29 14:35:10 ot_train.py:459 step:64K smpl:32M ep:22K epch:107.62 loss:0.016 grdn:1.943 lr:4.5e-05 updt_s:0.688 data_s:4.321
+INFO 2026-07-29 14:51:23 ot_train.py:459 step:64K smpl:32M ep:22K epch:107.96 loss:0.017 grdn:2.064 lr:4.5e-05 updt_s:0.676 data_s:4.188
+INFO 2026-07-29 15:07:26 ot_train.py:459 step:64K smpl:32M ep:22K epch:108.30 loss:0.007 grdn:1.855 lr:4.5e-05 updt_s:0.844 data_s:3.970
+INFO 2026-07-29 15:23:48 ot_train.py:459 step:64K smpl:32M ep:22K epch:108.64 loss:0.008 grdn:1.937 lr:4.5e-05 updt_s:0.624 data_s:4.280
+INFO 2026-07-29 15:40:34 ot_train.py:459 step:64K smpl:32M ep:22K epch:108.97 loss:0.016 grdn:2.147 lr:4.5e-05 updt_s:0.842 data_s:4.188
+INFO 2026-07-29 15:57:06 ot_train.py:459 step:65K smpl:32M ep:22K epch:109.31 loss:0.018 grdn:2.062 lr:4.5e-05 updt_s:0.969 data_s:3.989
+INFO 2026-07-29 16:14:03 ot_train.py:459 step:65K smpl:32M ep:22K epch:109.65 loss:0.013 grdn:1.991 lr:4.5e-05 updt_s:1.378 data_s:3.706
+INFO 2026-07-29 16:30:31 ot_train.py:459 step:65K smpl:32M ep:22K epch:109.99 loss:0.013 grdn:2.015 lr:4.5e-05 updt_s:1.446 data_s:3.491
+INFO 2026-07-29 16:47:18 ot_train.py:459 step:65K smpl:32M ep:22K epch:110.33 loss:0.012 grdn:1.970 lr:4.5e-05 updt_s:3.559 data_s:1.478
+INFO 2026-07-29 17:03:41 ot_train.py:459 step:65K smpl:32M ep:22K epch:110.67 loss:0.016 grdn:1.993 lr:4.5e-05 updt_s:1.581 data_s:3.329
+INFO 2026-07-29 17:19:56 ot_train.py:459 step:66K smpl:33M ep:22K epch:111.00 loss:0.018 grdn:1.914 lr:4.5e-05 updt_s:1.639 data_s:3.238
+INFO 2026-07-29 17:36:23 ot_train.py:459 step:66K smpl:33M ep:22K epch:111.34 loss:0.014 grdn:1.986 lr:4.5e-05 updt_s:0.666 data_s:4.268
+INFO 2026-07-29 17:52:59 ot_train.py:459 step:66K smpl:33M ep:22K epch:111.68 loss:0.016 grdn:2.084 lr:4.5e-05 updt_s:0.924 data_s:4.052
+INFO 2026-07-29 18:09:11 ot_train.py:459 step:66K smpl:33M ep:22K epch:112.02 loss:0.010 grdn:1.971 lr:4.5e-05 updt_s:1.114 data_s:3.745
+INFO 2026-07-29 18:25:17 ot_train.py:459 step:66K smpl:33M ep:22K epch:112.36 loss:0.014 grdn:1.986 lr:4.5e-05 updt_s:1.088 data_s:3.740
+INFO 2026-07-29 18:42:10 ot_train.py:459 step:67K smpl:33M ep:23K epch:112.70 loss:0.009 grdn:1.844 lr:4.5e-05 updt_s:0.945 data_s:4.119
+INFO 2026-07-29 18:58:30 ot_train.py:459 step:67K smpl:33M ep:23K epch:113.03 loss:0.021 grdn:2.068 lr:4.5e-05 updt_s:0.767 data_s:4.131
+INFO 2026-07-29 19:14:41 ot_train.py:459 step:67K smpl:33M ep:23K epch:113.37 loss:0.019 grdn:1.971 lr:4.5e-05 updt_s:1.314 data_s:3.541
+INFO 2026-07-29 19:31:00 ot_train.py:459 step:67K smpl:33M ep:23K epch:113.71 loss:0.013 grdn:1.912 lr:4.5e-05 updt_s:0.828 data_s:4.065
+INFO 2026-07-29 19:47:20 ot_train.py:459 step:67K smpl:33M ep:23K epch:114.05 loss:0.018 grdn:1.887 lr:4.5e-05 updt_s:1.910 data_s:2.987
+INFO 2026-07-29 20:04:00 ot_train.py:459 step:68K smpl:34M ep:23K epch:114.39 loss:0.012 grdn:1.813 lr:4.5e-05 updt_s:0.704 data_s:4.293
+INFO 2026-07-29 20:20:52 ot_train.py:459 step:68K smpl:34M ep:23K epch:114.73 loss:0.016 grdn:1.950 lr:4.5e-05 updt_s:0.886 data_s:4.173
+INFO 2026-07-29 20:37:31 ot_train.py:459 step:68K smpl:34M ep:23K epch:115.07 loss:0.012 grdn:1.998 lr:4.5e-05 updt_s:0.734 data_s:4.257
+INFO 2026-07-29 20:53:55 ot_train.py:459 step:68K smpl:34M ep:23K epch:115.40 loss:0.014 grdn:2.043 lr:4.5e-05 updt_s:0.689 data_s:4.230
+INFO 2026-07-29 21:10:34 ot_train.py:459 step:68K smpl:34M ep:23K epch:115.74 loss:0.017 grdn:2.000 lr:4.5e-05 updt_s:0.636 data_s:4.357
+INFO 2026-07-29 21:27:12 ot_train.py:459 step:69K smpl:34M ep:23K epch:116.08 loss:0.014 grdn:1.937 lr:4.5e-05 updt_s:0.749 data_s:4.240
+INFO 2026-07-29 21:43:18 ot_train.py:459 step:69K smpl:34M ep:23K epch:116.42 loss:0.011 grdn:1.874 lr:4.5e-05 updt_s:0.735 data_s:4.092
+INFO 2026-07-29 22:00:17 ot_train.py:459 step:69K smpl:34M ep:23K epch:116.76 loss:0.013 grdn:2.032 lr:4.5e-05 updt_s:2.176 data_s:2.919
+INFO 2026-07-29 22:16:31 ot_train.py:459 step:69K smpl:34M ep:23K epch:117.10 loss:0.011 grdn:1.836 lr:4.5e-05 updt_s:3.232 data_s:1.636
+INFO 2026-07-29 22:32:56 ot_train.py:459 step:69K smpl:34M ep:23K epch:117.43 loss:0.010 grdn:1.997 lr:4.5e-05 updt_s:0.711 data_s:4.213
+INFO 2026-07-29 22:49:55 ot_train.py:459 step:70K smpl:35M ep:24K epch:117.77 loss:0.012 grdn:1.976 lr:4.5e-05 updt_s:0.714 data_s:4.380
+INFO 2026-07-29 23:06:11 ot_train.py:459 step:70K smpl:35M ep:24K epch:118.11 loss:0.016 grdn:2.043 lr:4.5e-05 updt_s:0.737 data_s:4.143
+INFO 2026-07-29 23:22:26 ot_train.py:459 step:70K smpl:35M ep:24K epch:118.45 loss:0.012 grdn:1.982 lr:4.5e-05 updt_s:0.728 data_s:4.145
+INFO 2026-07-29 23:22:26 ot_train.py:479 Checkpoint policy after step 70000
+INFO 2026-07-29 23:39:19 ot_train.py:459 step:70K smpl:35M ep:24K epch:118.79 loss:0.013 grdn:2.019 lr:4.5e-05 updt_s:0.698 data_s:4.364
+INFO 2026-07-29 23:55:39 ot_train.py:459 step:70K smpl:35M ep:24K epch:119.13 loss:0.009 grdn:1.938 lr:4.5e-05 updt_s:1.750 data_s:3.146
+INFO 2026-07-30 00:12:12 ot_train.py:459 step:71K smpl:35M ep:24K epch:119.47 loss:0.021 grdn:2.074 lr:4.5e-05 updt_s:0.988 data_s:3.979
+INFO 2026-07-30 00:29:03 ot_train.py:459 step:71K smpl:35M ep:24K epch:119.80 loss:0.016 grdn:2.026 lr:4.5e-05 updt_s:0.982 data_s:4.069
+INFO 2026-07-30 00:45:30 ot_train.py:459 step:71K smpl:35M ep:24K epch:120.14 loss:0.017 grdn:1.982 lr:4.5e-05 updt_s:0.851 data_s:4.084
+INFO 2026-07-30 01:01:50 ot_train.py:459 step:71K smpl:35M ep:24K epch:120.48 loss:0.010 grdn:1.876 lr:4.5e-05 updt_s:3.775 data_s:1.123
+INFO 2026-07-30 01:18:22 ot_train.py:459 step:71K smpl:35M ep:24K epch:120.82 loss:0.018 grdn:2.003 lr:4.5e-05 updt_s:4.336 data_s:0.619
+INFO 2026-07-30 01:34:27 ot_train.py:459 step:72K smpl:36M ep:24K epch:121.16 loss:0.019 grdn:1.937 lr:4.5e-05 updt_s:4.722 data_s:0.101
+INFO 2026-07-30 01:50:27 ot_train.py:459 step:72K smpl:36M ep:24K epch:121.50 loss:0.017 grdn:1.905 lr:4.5e-05 updt_s:4.390 data_s:0.410
+INFO 2026-07-30 02:07:02 ot_train.py:459 step:72K smpl:36M ep:24K epch:121.83 loss:0.015 grdn:1.984 lr:4.5e-05 updt_s:4.148 data_s:0.826
+INFO 2026-07-30 02:23:17 ot_train.py:459 step:72K smpl:36M ep:24K epch:122.17 loss:0.011 grdn:1.874 lr:4.5e-05 updt_s:4.765 data_s:0.102
+INFO 2026-07-30 02:39:39 ot_train.py:459 step:72K smpl:36M ep:25K epch:122.51 loss:0.015 grdn:2.010 lr:4.5e-05 updt_s:4.810 data_s:0.099
+INFO 2026-07-30 02:55:59 ot_train.py:459 step:73K smpl:36M ep:25K epch:122.85 loss:0.017 grdn:1.994 lr:4.5e-05 updt_s:1.648 data_s:3.253
+INFO 2026-07-30 03:11:57 ot_train.py:459 step:73K smpl:36M ep:25K epch:123.19 loss:0.013 grdn:1.926 lr:4.5e-05 updt_s:1.025 data_s:3.763
+INFO 2026-07-30 03:27:51 ot_train.py:459 step:73K smpl:36M ep:25K epch:123.53 loss:0.015 grdn:2.020 lr:4.5e-05 updt_s:0.744 data_s:4.023
+INFO 2026-07-30 03:44:15 ot_train.py:459 step:73K smpl:36M ep:25K epch:123.86 loss:0.014 grdn:1.991 lr:4.5e-05 updt_s:2.969 data_s:1.950
+INFO 2026-07-30 04:00:27 ot_train.py:459 step:73K smpl:36M ep:25K epch:124.20 loss:0.011 grdn:1.976 lr:4.5e-05 updt_s:3.417 data_s:1.439
+INFO 2026-07-30 04:16:55 ot_train.py:459 step:74K smpl:37M ep:25K epch:124.54 loss:0.011 grdn:1.951 lr:4.5e-05 updt_s:0.746 data_s:4.193
+INFO 2026-07-30 04:33:27 ot_train.py:459 step:74K smpl:37M ep:25K epch:124.88 loss:0.011 grdn:1.876 lr:4.5e-05 updt_s:4.252 data_s:0.705
+INFO 2026-07-30 04:49:30 ot_train.py:459 step:74K smpl:37M ep:25K epch:125.22 loss:0.005 grdn:1.843 lr:4.5e-05 updt_s:3.871 data_s:0.940
+INFO 2026-07-30 05:05:54 ot_train.py:459 step:74K smpl:37M ep:25K epch:125.56 loss:0.009 grdn:1.859 lr:4.5e-05 updt_s:1.119 data_s:3.802
+INFO 2026-07-30 05:22:15 ot_train.py:459 step:74K smpl:37M ep:25K epch:125.90 loss:0.010 grdn:1.875 lr:4.5e-05 updt_s:2.518 data_s:2.383
+INFO 2026-07-30 05:38:24 ot_train.py:459 step:75K smpl:37M ep:25K epch:126.23 loss:0.013 grdn:2.015 lr:4.5e-05 updt_s:2.330 data_s:2.514
+INFO 2026-07-30 05:54:31 ot_train.py:459 step:75K smpl:37M ep:25K epch:126.57 loss:0.010 grdn:2.026 lr:4.5e-05 updt_s:1.641 data_s:3.191
+INFO 2026-07-30 06:11:19 ot_train.py:459 step:75K smpl:37M ep:25K epch:126.91 loss:0.006 grdn:1.900 lr:4.5e-05 updt_s:0.672 data_s:4.367
+INFO 2026-07-30 06:27:59 ot_train.py:459 step:75K smpl:37M ep:25K epch:127.25 loss:0.017 grdn:2.116 lr:4.5e-05 updt_s:0.698 data_s:4.301
+INFO 2026-07-30 06:44:32 ot_train.py:459 step:75K smpl:37M ep:26K epch:127.59 loss:0.010 grdn:1.979 lr:4.5e-05 updt_s:1.180 data_s:3.784
+INFO 2026-07-30 07:01:18 ot_train.py:459 step:76K smpl:37M ep:26K epch:127.93 loss:0.010 grdn:1.906 lr:4.5e-05 updt_s:4.059 data_s:0.971
+INFO 2026-07-30 07:17:34 ot_train.py:459 step:76K smpl:38M ep:26K epch:128.26 loss:0.010 grdn:1.990 lr:4.5e-05 updt_s:2.049 data_s:2.829
+INFO 2026-07-30 07:34:03 ot_train.py:459 step:76K smpl:38M ep:26K epch:128.60 loss:0.011 grdn:1.979 lr:4.5e-05 updt_s:1.866 data_s:3.074
+INFO 2026-07-30 07:50:24 ot_train.py:459 step:76K smpl:38M ep:26K epch:128.94 loss:0.009 grdn:1.992 lr:4.5e-05 updt_s:0.698 data_s:4.208
+INFO 2026-07-30 08:06:22 ot_train.py:459 step:76K smpl:38M ep:26K epch:129.28 loss:0.007 grdn:2.026 lr:4.5e-05 updt_s:1.902 data_s:2.885
+INFO 2026-07-30 08:22:33 ot_train.py:459 step:77K smpl:38M ep:26K epch:129.62 loss:0.007 grdn:1.929 lr:4.5e-05 updt_s:1.478 data_s:3.376
+INFO 2026-07-30 08:39:14 ot_train.py:459 step:77K smpl:38M ep:26K epch:129.96 loss:0.004 grdn:1.938 lr:4.5e-05 updt_s:1.165 data_s:3.836
+INFO 2026-07-30 08:55:54 ot_train.py:459 step:77K smpl:38M ep:26K epch:130.29 loss:0.005 grdn:1.989 lr:4.5e-05 updt_s:0.722 data_s:4.279
+INFO 2026-07-30 09:12:36 ot_train.py:459 step:77K smpl:38M ep:26K epch:130.63 loss:0.012 grdn:1.946 lr:4.5e-05 updt_s:0.718 data_s:4.291
+INFO 2026-07-30 09:29:27 ot_train.py:459 step:77K smpl:38M ep:26K epch:130.97 loss:0.008 grdn:1.901 lr:4.5e-05 updt_s:0.885 data_s:4.168
+INFO 2026-07-30 09:45:55 ot_train.py:459 step:78K smpl:38M ep:26K epch:131.31 loss:0.012 grdn:1.965 lr:4.5e-05 updt_s:2.100 data_s:2.838
+INFO 2026-07-30 10:03:14 ot_train.py:459 step:78K smpl:39M ep:26K epch:131.65 loss:0.015 grdn:1.974 lr:4.5e-05 updt_s:2.635 data_s:2.557
+INFO 2026-07-30 10:20:21 ot_train.py:459 step:78K smpl:39M ep:26K epch:131.99 loss:0.013 grdn:2.026 lr:4.5e-05 updt_s:0.743 data_s:4.390
+INFO 2026-07-30 10:37:50 ot_train.py:459 step:78K smpl:39M ep:26K epch:132.33 loss:0.016 grdn:2.177 lr:4.5e-05 updt_s:0.738 data_s:4.503
+INFO 2026-07-30 10:54:59 ot_train.py:459 step:78K smpl:39M ep:27K epch:132.66 loss:0.009 grdn:2.046 lr:4.5e-05 updt_s:0.773 data_s:4.371
+INFO 2026-07-30 11:11:37 ot_train.py:459 step:79K smpl:39M ep:27K epch:133.00 loss:0.011 grdn:2.060 lr:4.5e-05 updt_s:0.783 data_s:4.204
+INFO 2026-07-30 11:28:11 ot_train.py:459 step:79K smpl:39M ep:27K epch:133.34 loss:0.016 grdn:2.115 lr:4.5e-05 updt_s:0.738 data_s:4.231
+INFO 2026-07-30 11:44:51 ot_train.py:459 step:79K smpl:39M ep:27K epch:133.68 loss:0.012 grdn:2.045 lr:4.5e-05 updt_s:0.689 data_s:4.312
+INFO 2026-07-30 12:01:15 ot_train.py:459 step:79K smpl:39M ep:27K epch:134.02 loss:0.011 grdn:2.002 lr:4.5e-05 updt_s:0.736 data_s:4.180
+INFO 2026-07-30 12:17:34 ot_train.py:459 step:79K smpl:39M ep:27K epch:134.36 loss:0.007 grdn:1.933 lr:4.5e-05 updt_s:0.704 data_s:4.193
+INFO 2026-07-30 12:34:11 ot_train.py:459 step:80K smpl:39M ep:27K epch:134.69 loss:0.013 grdn:2.038 lr:4.5e-05 updt_s:0.689 data_s:4.294
+INFO 2026-07-30 12:50:35 ot_train.py:459 step:80K smpl:40M ep:27K epch:135.03 loss:0.011 grdn:2.028 lr:4.5e-05 updt_s:0.722 data_s:4.193
+INFO 2026-07-30 13:06:45 ot_train.py:459 step:80K smpl:40M ep:27K epch:135.37 loss:0.020 grdn:2.186 lr:4.5e-05 updt_s:1.098 data_s:3.752
+INFO 2026-07-30 13:06:45 ot_train.py:479 Checkpoint policy after step 80000
+INFO 2026-07-30 13:22:40 ot_train.py:459 step:80K smpl:40M ep:27K epch:135.71 loss:0.013 grdn:2.070 lr:4.5e-05 updt_s:1.735 data_s:3.038
+INFO 2026-07-30 13:38:38 ot_train.py:459 step:80K smpl:40M ep:27K epch:136.05 loss:0.008 grdn:1.928 lr:4.5e-05 updt_s:0.692 data_s:4.094
+INFO 2026-07-30 13:54:25 ot_train.py:459 step:81K smpl:40M ep:27K epch:136.39 loss:0.011 grdn:1.944 lr:4.5e-05 updt_s:0.793 data_s:3.940
+INFO 2026-07-30 14:10:26 ot_train.py:459 step:81K smpl:40M ep:27K epch:136.72 loss:0.008 grdn:1.890 lr:4.5e-05 updt_s:0.661 data_s:4.140
+INFO 2026-07-30 14:26:15 ot_train.py:459 step:81K smpl:40M ep:27K epch:137.06 loss:0.007 grdn:2.001 lr:4.5e-05 updt_s:1.585 data_s:3.162
+INFO 2026-07-30 14:42:16 ot_train.py:459 step:81K smpl:40M ep:27K epch:137.40 loss:0.018 grdn:2.101 lr:4.5e-05 updt_s:2.518 data_s:2.283
+INFO 2026-07-30 14:58:51 ot_train.py:459 step:81K smpl:40M ep:28K epch:137.74 loss:0.006 grdn:1.977 lr:4.5e-05 updt_s:1.653 data_s:3.323
+INFO 2026-07-30 15:14:55 ot_train.py:459 step:82K smpl:40M ep:28K epch:138.08 loss:0.005 grdn:1.857 lr:4.5e-05 updt_s:0.767 data_s:4.051
+INFO 2026-07-30 15:30:44 ot_train.py:459 step:82K smpl:41M ep:28K epch:138.42 loss:0.000 grdn:1.835 lr:4.5e-05 updt_s:0.729 data_s:4.015
+INFO 2026-07-30 15:47:38 ot_train.py:459 step:82K smpl:41M ep:28K epch:138.76 loss:0.007 grdn:1.867 lr:4.5e-05 updt_s:0.728 data_s:4.341
+INFO 2026-07-30 16:03:48 ot_train.py:459 step:82K smpl:41M ep:28K epch:139.09 loss:0.010 grdn:1.873 lr:4.5e-05 updt_s:0.802 data_s:4.043
+INFO 2026-07-30 16:20:04 ot_train.py:459 step:82K smpl:41M ep:28K epch:139.43 loss:0.017 grdn:2.024 lr:4.5e-05 updt_s:0.976 data_s:3.906
+INFO 2026-07-30 16:36:09 ot_train.py:459 step:83K smpl:41M ep:28K epch:139.77 loss:0.012 grdn:2.045 lr:4.5e-05 updt_s:1.871 data_s:2.947
+INFO 2026-07-30 16:52:12 ot_train.py:459 step:83K smpl:41M ep:28K epch:140.11 loss:0.011 grdn:2.170 lr:4.5e-05 updt_s:1.126 data_s:3.690
+INFO 2026-07-30 17:07:58 ot_train.py:459 step:83K smpl:41M ep:28K epch:140.45 loss:0.011 grdn:1.983 lr:4.5e-05 updt_s:0.842 data_s:3.885
+INFO 2026-07-30 17:24:10 ot_train.py:459 step:83K smpl:41M ep:28K epch:140.79 loss:0.008 grdn:1.969 lr:4.5e-05 updt_s:0.722 data_s:4.135
+INFO 2026-07-30 17:39:48 ot_train.py:459 step:83K smpl:41M ep:28K epch:141.12 loss:0.011 grdn:1.995 lr:4.5e-05 updt_s:0.764 data_s:3.927
+INFO 2026-07-30 17:55:49 ot_train.py:459 step:84K smpl:41M ep:28K epch:141.46 loss:0.010 grdn:2.004 lr:4.5e-05 updt_s:2.955 data_s:1.847
+INFO 2026-07-30 18:12:47 ot_train.py:459 step:84K smpl:42M ep:28K epch:141.80 loss:0.006 grdn:1.998 lr:4.5e-05 updt_s:4.661 data_s:0.429
+INFO 2026-07-30 18:28:52 ot_train.py:459 step:84K smpl:42M ep:28K epch:142.14 loss:0.013 grdn:2.102 lr:4.5e-05 updt_s:4.523 data_s:0.295
+INFO 2026-07-30 18:44:48 ot_train.py:459 step:84K smpl:42M ep:28K epch:142.48 loss:0.010 grdn:2.004 lr:4.5e-05 updt_s:2.769 data_s:2.011
+INFO 2026-07-30 19:01:22 ot_train.py:459 step:84K smpl:42M ep:29K epch:142.82 loss:0.007 grdn:1.998 lr:4.5e-05 updt_s:3.334 data_s:1.635
+INFO 2026-07-30 19:17:28 ot_train.py:459 step:85K smpl:42M ep:29K epch:143.16 loss:0.006 grdn:1.908 lr:4.5e-05 updt_s:1.541 data_s:3.289
+INFO 2026-07-30 19:33:39 ot_train.py:459 step:85K smpl:42M ep:29K epch:143.49 loss:0.010 grdn:1.967 lr:4.5e-05 updt_s:0.734 data_s:4.117
+INFO 2026-07-30 19:49:58 ot_train.py:459 step:85K smpl:42M ep:29K epch:143.83 loss:0.011 grdn:1.963 lr:4.5e-05 updt_s:1.712 data_s:3.183
+INFO 2026-07-30 20:06:12 ot_train.py:459 step:85K smpl:42M ep:29K epch:144.17 loss:0.010 grdn:1.981 lr:4.5e-05 updt_s:0.926 data_s:3.940
+INFO 2026-07-30 20:22:13 ot_train.py:459 step:85K smpl:42M ep:29K epch:144.51 loss:0.011 grdn:2.071 lr:4.5e-05 updt_s:0.714 data_s:4.093
+INFO 2026-07-30 20:38:35 ot_train.py:459 step:86K smpl:42M ep:29K epch:144.85 loss:0.009 grdn:1.974 lr:4.5e-05 updt_s:0.661 data_s:4.248
+INFO 2026-07-30 20:54:49 ot_train.py:459 step:86K smpl:43M ep:29K epch:145.19 loss:0.012 grdn:2.056 lr:4.5e-05 updt_s:0.733 data_s:4.135
+INFO 2026-07-30 21:11:07 ot_train.py:459 step:86K smpl:43M ep:29K epch:145.52 loss:0.017 grdn:2.105 lr:4.5e-05 updt_s:0.729 data_s:4.159
+INFO 2026-07-30 21:27:36 ot_train.py:459 step:86K smpl:43M ep:29K epch:145.86 loss:0.009 grdn:1.968 lr:4.5e-05 updt_s:0.668 data_s:4.275
+INFO 2026-07-30 21:43:50 ot_train.py:459 step:86K smpl:43M ep:29K epch:146.20 loss:0.006 grdn:1.939 lr:4.5e-05 updt_s:0.763 data_s:4.103
+INFO 2026-07-30 22:00:02 ot_train.py:459 step:87K smpl:43M ep:29K epch:146.54 loss:0.002 grdn:1.983 lr:4.5e-05 updt_s:3.145 data_s:1.716
+INFO 2026-07-30 22:16:22 ot_train.py:459 step:87K smpl:43M ep:29K epch:146.88 loss:0.015 grdn:2.086 lr:4.5e-05 updt_s:4.233 data_s:0.665
+INFO 2026-07-30 22:32:40 ot_train.py:459 step:87K smpl:43M ep:29K epch:147.22 loss:0.014 grdn:1.973 lr:4.5e-05 updt_s:3.476 data_s:1.411
+INFO 2026-07-30 22:49:04 ot_train.py:459 step:87K smpl:43M ep:30K epch:147.55 loss:0.011 grdn:2.016 lr:4.5e-05 updt_s:4.263 data_s:0.654
+INFO 2026-07-30 23:05:26 ot_train.py:459 step:87K smpl:43M ep:30K epch:147.89 loss:0.011 grdn:1.967 lr:4.5e-05 updt_s:4.032 data_s:0.875
+INFO 2026-07-30 23:21:33 ot_train.py:459 step:88K smpl:43M ep:30K epch:148.23 loss:0.000 grdn:1.864 lr:4.5e-05 updt_s:2.813 data_s:2.019
+INFO 2026-07-30 23:37:51 ot_train.py:459 step:88K smpl:44M ep:30K epch:148.57 loss:0.010 grdn:1.999 lr:4.5e-05 updt_s:3.762 data_s:1.130
+INFO 2026-07-30 23:54:25 ot_train.py:459 step:88K smpl:44M ep:30K epch:148.91 loss:0.016 grdn:2.051 lr:4.5e-05 updt_s:3.428 data_s:1.538
+INFO 2026-07-31 00:10:52 ot_train.py:459 step:88K smpl:44M ep:30K epch:149.25 loss:0.008 grdn:1.916 lr:4.5e-05 updt_s:1.324 data_s:3.612
+INFO 2026-07-31 00:27:09 ot_train.py:459 step:88K smpl:44M ep:30K epch:149.59 loss:0.011 grdn:2.031 lr:4.5e-05 updt_s:1.002 data_s:3.881
+INFO 2026-07-31 00:43:41 ot_train.py:459 step:89K smpl:44M ep:30K epch:149.92 loss:0.010 grdn:1.990 lr:4.5e-05 updt_s:4.399 data_s:0.560
+INFO 2026-07-31 00:59:59 ot_train.py:459 step:89K smpl:44M ep:30K epch:150.26 loss:0.003 grdn:1.977 lr:4.5e-05 updt_s:3.742 data_s:1.146
+INFO 2026-07-31 01:16:15 ot_train.py:459 step:89K smpl:44M ep:30K epch:150.60 loss:0.003 grdn:2.051 lr:4.5e-05 updt_s:4.075 data_s:0.804
+INFO 2026-07-31 01:32:21 ot_train.py:459 step:89K smpl:44M ep:30K epch:150.94 loss:0.013 grdn:2.156 lr:4.5e-05 updt_s:1.044 data_s:3.784
+INFO 2026-07-31 01:48:14 ot_train.py:459 step:89K smpl:44M ep:30K epch:151.28 loss:0.011 grdn:2.026 lr:4.5e-05 updt_s:1.228 data_s:3.534
+INFO 2026-07-31 02:04:20 ot_train.py:459 step:90K smpl:44M ep:30K epch:151.62 loss:0.014 grdn:2.058 lr:4.5e-05 updt_s:1.830 data_s:2.999
+INFO 2026-07-31 02:20:47 ot_train.py:459 step:90K smpl:45M ep:30K epch:151.95 loss:0.011 grdn:2.114 lr:4.5e-05 updt_s:2.662 data_s:2.273
+INFO 2026-07-31 02:37:09 ot_train.py:459 step:90K smpl:45M ep:30K epch:152.29 loss:0.010 grdn:2.103 lr:4.5e-05 updt_s:1.029 data_s:3.877
+INFO 2026-07-31 02:37:09 ot_train.py:479 Checkpoint policy after step 90000
+INFO 2026-07-31 02:53:23 ot_train.py:459 step:90K smpl:45M ep:31K epch:152.63 loss:0.001 grdn:1.925 lr:4.5e-05 updt_s:1.723 data_s:3.143
+INFO 2026-07-31 03:09:59 ot_train.py:459 step:90K smpl:45M ep:31K epch:152.97 loss:0.009 grdn:2.088 lr:4.5e-05 updt_s:4.708 data_s:0.274
+INFO 2026-07-31 03:26:06 ot_train.py:459 step:91K smpl:45M ep:31K epch:153.31 loss:0.008 grdn:2.019 lr:4.5e-05 updt_s:2.927 data_s:1.902
+INFO 2026-07-31 03:42:36 ot_train.py:459 step:91K smpl:45M ep:31K epch:153.65 loss:0.006 grdn:2.014 lr:4.5e-05 updt_s:4.533 data_s:0.418
+INFO 2026-07-31 03:58:48 ot_train.py:459 step:91K smpl:45M ep:31K epch:153.98 loss:0.009 grdn:2.125 lr:4.5e-05 updt_s:3.814 data_s:1.040
+INFO 2026-07-31 04:14:58 ot_train.py:459 step:91K smpl:45M ep:31K epch:154.32 loss:0.010 grdn:1.995 lr:4.5e-05 updt_s:4.750 data_s:0.098
+INFO 2026-07-31 04:31:12 ot_train.py:459 step:91K smpl:45M ep:31K epch:154.66 loss:0.010 grdn:2.010 lr:4.5e-05 updt_s:3.212 data_s:1.655
+INFO 2026-07-31 04:47:35 ot_train.py:459 step:92K smpl:45M ep:31K epch:155.00 loss:0.010 grdn:2.070 lr:4.5e-05 updt_s:0.745 data_s:4.172
+INFO 2026-07-31 05:03:21 ot_train.py:459 step:92K smpl:46M ep:31K epch:155.34 loss:0.011 grdn:2.060 lr:4.5e-05 updt_s:2.137 data_s:2.591
+INFO 2026-07-31 05:19:23 ot_train.py:459 step:92K smpl:46M ep:31K epch:155.68 loss:0.006 grdn:2.037 lr:4.5e-05 updt_s:1.912 data_s:2.897
+INFO 2026-07-31 05:35:25 ot_train.py:459 step:92K smpl:46M ep:31K epch:156.02 loss:0.001 grdn:1.876 lr:4.5e-05 updt_s:0.704 data_s:4.105
+INFO 2026-07-31 05:51:22 ot_train.py:459 step:92K smpl:46M ep:31K epch:156.35 loss:0.013 grdn:2.080 lr:4.5e-05 updt_s:0.725 data_s:4.057
+INFO 2026-07-31 06:07:52 ot_train.py:459 step:93K smpl:46M ep:31K epch:156.69 loss:0.008 grdn:1.885 lr:4.5e-05 updt_s:0.716 data_s:4.235
+INFO 2026-07-31 06:24:20 ot_train.py:459 step:93K smpl:46M ep:31K epch:157.03 loss:0.012 grdn:2.066 lr:4.5e-05 updt_s:0.719 data_s:4.220
+INFO 2026-07-31 06:40:32 ot_train.py:459 step:93K smpl:46M ep:31K epch:157.37 loss:0.011 grdn:2.071 lr:4.5e-05 updt_s:2.868 data_s:1.987
+INFO 2026-07-31 06:57:26 ot_train.py:459 step:93K smpl:46M ep:32K epch:157.71 loss:0.017 grdn:2.219 lr:4.5e-05 updt_s:3.907 data_s:1.163
+INFO 2026-07-31 07:13:53 ot_train.py:459 step:93K smpl:46M ep:32K epch:158.05 loss:0.012 grdn:2.082 lr:4.5e-05 updt_s:4.835 data_s:0.098
+INFO 2026-07-31 07:30:08 ot_train.py:459 step:94K smpl:46M ep:32K epch:158.38 loss:0.006 grdn:1.997 lr:4.5e-05 updt_s:4.773 data_s:0.102
+INFO 2026-07-31 07:46:32 ot_train.py:459 step:94K smpl:47M ep:32K epch:158.72 loss:0.012 grdn:2.058 lr:4.5e-05 updt_s:1.774 data_s:3.143
+INFO 2026-07-31 08:02:27 ot_train.py:459 step:94K smpl:47M ep:32K epch:159.06 loss:0.011 grdn:2.102 lr:4.5e-05 updt_s:0.640 data_s:4.134
+INFO 2026-07-31 08:18:34 ot_train.py:459 step:94K smpl:47M ep:32K epch:159.40 loss:0.003 grdn:2.028 lr:4.5e-05 updt_s:0.688 data_s:4.147
+INFO 2026-07-31 08:35:02 ot_train.py:459 step:94K smpl:47M ep:32K epch:159.74 loss:0.010 grdn:2.055 lr:4.5e-05 updt_s:1.405 data_s:3.532
+INFO 2026-07-31 08:51:22 ot_train.py:459 step:95K smpl:47M ep:32K epch:160.08 loss:0.012 grdn:2.050 lr:4.5e-05 updt_s:1.727 data_s:3.169
+INFO 2026-07-31 09:07:21 ot_train.py:459 step:95K smpl:47M ep:32K epch:160.41 loss:0.012 grdn:1.965 lr:4.5e-05 updt_s:0.733 data_s:4.064
+INFO 2026-07-31 09:23:20 ot_train.py:459 step:95K smpl:47M ep:32K epch:160.75 loss:0.010 grdn:2.034 lr:4.5e-05 updt_s:0.829 data_s:3.962
+INFO 2026-07-31 09:39:11 ot_train.py:459 step:95K smpl:47M ep:32K epch:161.09 loss:0.018 grdn:2.153 lr:4.5e-05 updt_s:1.601 data_s:3.154
+INFO 2026-07-31 09:55:01 ot_train.py:459 step:95K smpl:47M ep:32K epch:161.43 loss:0.011 grdn:2.119 lr:4.5e-05 updt_s:1.486 data_s:3.262
+INFO 2026-07-31 10:11:52 ot_train.py:459 step:96K smpl:47M ep:32K epch:161.77 loss:0.012 grdn:2.112 lr:4.5e-05 updt_s:3.982 data_s:1.072
+INFO 2026-07-31 10:27:55 ot_train.py:459 step:96K smpl:48M ep:32K epch:162.11 loss:0.010 grdn:2.165 lr:4.5e-05 updt_s:4.673 data_s:0.140
+INFO 2026-07-31 10:44:03 ot_train.py:459 step:96K smpl:48M ep:32K epch:162.45 loss:0.010 grdn:2.087 lr:4.5e-05 updt_s:3.819 data_s:1.020
+INFO 2026-07-31 11:00:53 ot_train.py:459 step:96K smpl:48M ep:33K epch:162.78 loss:0.011 grdn:2.179 lr:4.5e-05 updt_s:1.713 data_s:3.333
+INFO 2026-07-31 11:17:26 ot_train.py:459 step:96K smpl:48M ep:33K epch:163.12 loss:0.011 grdn:2.100 lr:4.5e-05 updt_s:0.727 data_s:4.238
+INFO 2026-07-31 11:34:00 ot_train.py:459 step:97K smpl:48M ep:33K epch:163.46 loss:0.012 grdn:2.064 lr:4.5e-05 updt_s:0.731 data_s:4.236
+INFO 2026-07-31 11:50:20 ot_train.py:459 step:97K smpl:48M ep:33K epch:163.80 loss:0.005 grdn:2.074 lr:4.5e-05 updt_s:0.719 data_s:4.183
+INFO 2026-07-31 12:06:41 ot_train.py:459 step:97K smpl:48M ep:33K epch:164.14 loss:0.003 grdn:2.009 lr:4.5e-05 updt_s:0.732 data_s:4.170
+INFO 2026-07-31 12:22:33 ot_train.py:459 step:97K smpl:48M ep:33K epch:164.48 loss:0.005 grdn:1.986 lr:4.5e-05 updt_s:0.893 data_s:3.863
+INFO 2026-07-31 12:39:26 ot_train.py:459 step:97K smpl:48M ep:33K epch:164.81 loss:0.010 grdn:2.092 lr:4.5e-05 updt_s:0.676 data_s:4.388
+INFO 2026-07-31 12:55:22 ot_train.py:459 step:98K smpl:48M ep:33K epch:165.15 loss:0.014 grdn:2.050 lr:4.5e-05 updt_s:0.715 data_s:4.066
+INFO 2026-07-31 13:11:12 ot_train.py:459 step:98K smpl:49M ep:33K epch:165.49 loss:0.012 grdn:1.978 lr:4.5e-05 updt_s:0.745 data_s:4.001
+INFO 2026-07-31 13:28:08 ot_train.py:459 step:98K smpl:49M ep:33K epch:165.83 loss:0.012 grdn:2.043 lr:4.5e-05 updt_s:0.728 data_s:4.351
+INFO 2026-07-31 13:44:24 ot_train.py:459 step:98K smpl:49M ep:33K epch:166.17 loss:0.004 grdn:1.943 lr:4.5e-05 updt_s:3.647 data_s:1.230
+INFO 2026-07-31 14:00:28 ot_train.py:459 step:98K smpl:49M ep:33K epch:166.51 loss:0.011 grdn:2.091 lr:4.5e-05 updt_s:3.301 data_s:1.519
+INFO 2026-07-31 14:16:59 ot_train.py:459 step:99K smpl:49M ep:33K epch:166.84 loss:0.000 grdn:1.839 lr:4.5e-05 updt_s:1.013 data_s:3.939
+INFO 2026-07-31 14:33:00 ot_train.py:459 step:99K smpl:49M ep:33K epch:167.18 loss:0.009 grdn:2.102 lr:4.5e-05 updt_s:0.681 data_s:4.125
+INFO 2026-07-31 14:49:10 ot_train.py:459 step:99K smpl:49M ep:34K epch:167.52 loss:0.007 grdn:2.140 lr:4.5e-05 updt_s:2.533 data_s:2.316
+INFO 2026-07-31 15:05:56 ot_train.py:459 step:99K smpl:49M ep:34K epch:167.86 loss:0.007 grdn:2.001 lr:4.5e-05 updt_s:4.692 data_s:0.332
+INFO 2026-07-31 15:21:56 ot_train.py:459 step:99K smpl:49M ep:34K epch:168.20 loss:0.007 grdn:2.053 lr:4.5e-05 updt_s:4.693 data_s:0.103
+INFO 2026-07-31 15:37:55 ot_train.py:459 step:100K smpl:49M ep:34K epch:168.54 loss:0.007 grdn:2.058 lr:4.5e-05 updt_s:4.605 data_s:0.191
+INFO 2026-07-31 15:54:11 ot_train.py:459 step:100K smpl:50M ep:34K epch:168.88 loss:0.008 grdn:2.127 lr:4.5e-05 updt_s:1.919 data_s:2.958
+INFO 2026-07-31 16:10:21 ot_train.py:459 step:100K smpl:50M ep:34K epch:169.21 loss:0.009 grdn:2.043 lr:4.5e-05 updt_s:1.475 data_s:3.373
+INFO 2026-07-31 16:10:21 ot_train.py:479 Checkpoint policy after step 100000
+INFO 2026-07-31 16:10:21 ot_train.py:553 End of training
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=3 socket_options=None
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x71066101e9c0>
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 start_tls.started ssl_context=<ssl.SSLContext object at 0x7106626cacd0> server_hostname='huggingface.co' timeout=3
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x71066755c110>
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 send_request_headers.started request=<Request [b'GET']>
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 send_request_body.started request=<Request [b'GET']>
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:21 re/_trace.py:47 receive_response_headers.started request=<Request [b'GET']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:21 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"1523-mQdmV5Bv85jNaKvO4A7GDNtqjeQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ed-676dce0040e9b4eb3b44405d;cde315d4-6ba4-490a-8ba7-e60a5900b347'), (b'RateLimit', b'"api";r=499;t=207'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'NhOGL3A4HtUffT_jH-IeelaIeO4xrSr650d5Eu7NAjPGpkQFJ1D88w==')])
+INFO 2026-07-31 16:10:22 _client.py:1025 HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_body.started request=<Request [b'GET']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'289'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:22 GMT'), (b'ETag', b'W/"121-WmNiTKjhMl/BfIQ+n0LXTzAy5RQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ee-59b3d48b13288c487a467d73;b066de96-58cd-4c65-9f9f-444adb6ef17f'), (b'RateLimit', b'"api";r=999;t=200'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'bmwt-B6cpUcvx68zC9ZtgRFhy5ccHWcUjxdNgXnBxdvkf88C71rqXA==')])
+INFO 2026-07-31 16:10:22 _client.py:1025 HTTP Request: POST https://huggingface.co/api/repos/create "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:22 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'text/plain; charset=utf-8'), (b'Content-Length', b'2'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:22 GMT'), (b'ETag', b'W/"2-nOO9QiTIwXgNtWtBJezz8kv3SLc"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ee-37a9b5c943980aac0380e191;2e0ba5b2-2b49-46b6-a9ec-34019f0d5fb0'), (b'RateLimit', b'"api";r=9998;t=206'), (b'RateLimit-Policy', b'"fixed window";"api";q=10000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'cibELEH8fC7X6Uu8vSkWwr2yFItBd3UY7VcYv4aqg06wvnx1K8SGLg==')])
+INFO 2026-07-31 16:10:23 _client.py:1025 HTTP Request: POST https://huggingface.co/api/validate-yaml "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'27'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:23 GMT'), (b'ETag', b'W/"1b-cMjusAgmzfbmgmCE/uezyFkHDTo"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ef-40cfa3f54144d7475f8629b4;be586077-f02e-48cc-a657-887118881350'), (b'RateLimit', b'"api";r=9945;t=205'), (b'RateLimit-Policy', b'"fixed window";"api";q=10000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'LFwFRUV-R1hr72gRGThexLED2jbngHQ49aqgqZhi28rhv_aRn2gPrA==')])
+INFO 2026-07-31 16:10:23 _client.py:1025 HTTP Request: POST https://huggingface.co/api/validate-yaml "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'27'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:23 GMT'), (b'ETag', b'W/"1b-cMjusAgmzfbmgmCE/uezyFkHDTo"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ef-1d386343796c59e958c95570;5ba3189c-5274-4727-a9dc-1860d10d3066'), (b'RateLimit', b'"api";r=9944;t=205'), (b'RateLimit-Policy', b'"fixed window";"api";q=10000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'6nJzu8oLIRSSIsww4h2XF-8b_flF8JGKGqzflMLh-tp2eJ45nWVYbw==')])
+INFO 2026-07-31 16:10:23 _client.py:1025 HTTP Request: POST https://huggingface.co/api/validate-yaml "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'340'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:23 GMT'), (b'ETag', b'W/"154-3nR4uVJIVj/bQhXNUieeolJcwCk"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ef-2791f5f14fe1d7a24136de4e;2f9fe6f3-765b-4329-ab26-3e58dd74fd6a'), (b'RateLimit', b'"api";r=998;t=199'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'HTDNq3sf6X6O4tKtpuwqR5QDhmcyglU7oLHG4g0zVybNZC8-Nbp9UA==')])
+INFO 2026-07-31 16:10:23 _client.py:1025 HTTP Request: POST https://huggingface.co/api/models/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/preupload/main "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:23 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:24 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/vnd.git-lfs+json; charset=utf-8'), (b'Content-Length', b'1197'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:23 GMT'), (b'ETag', b'W/"4ad-wjSj3yZ8Xm9+CyhJ53WQFWi9oGc"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc8ef-1344654237937f2365e10b03;66b31a14-ea28-41b6-a940-79de6aa2b2a7'), (b'RateLimit', b'"api";r=997;t=199'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de6fd68c70ca3c12cb609faad680c294.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'r9DVEOopn_938yMPXz0nUeOK5CAUITc0DzStPiDacVmF8n1sBEjhdw==')])
+INFO 2026-07-31 16:10:24 _client.py:1025 HTTP Request: POST https://huggingface.co/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200.git/info/lfs/objects/batch "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:24 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:24 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:24 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:24 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 close.started
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 close.complete
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x710661e0fbf0>
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 start_tls.started ssl_context=<ssl.SSLContext object at 0x7106626cacd0> server_hostname='huggingface.co' timeout=None
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x710698d3b8f0>
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:42 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:43 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'280'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:43 GMT'), (b'ETag', b'W/"118-aW8W0mq5MyoE3OOs4PSrrT9DmFE"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc902-6a51919023c49a49583d500a;99a3c5f5-d86d-43f3-afef-09e93a790be4'), (b'RateLimit', b'"api";r=995;t=180'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 f0dcf75dc85e63a0f758c76303384fe2.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'0mhXOqukjWbIDIOip28lVzOTSwt3M84h6GNvMk6RAOlNBXI91tNgig==')])
+INFO 2026-07-31 16:10:43 _client.py:1025 HTTP Request: POST https://huggingface.co/api/models/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/commit/main "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:43 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:43 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:43 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:43 re/_trace.py:47 response_closed.complete
+INFO 2026-07-31 16:10:43 etrained.py:245 Model pushed to https://huggingface.co/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 409, b'Conflict', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'295'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:44 GMT'), (b'ETag', b'W/"127-WRJlmCeB65lhcT++HAA+x1IbOZc"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc904-5555617318c265f070afb47c;b8bc10be-5c88-46f9-bada-b96c4466479e'), (b'RateLimit', b'"api";r=994;t=178'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Error-Message', b'You already created this model repo: coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 f0dcf75dc85e63a0f758c76303384fe2.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'tArJGK1GAuXATG9EGYQJwG1eKvmZn2ovmeKZVtC5GOt_EH8P49gH3Q==')])
+INFO 2026-07-31 16:10:44 _client.py:1025 HTTP Request: POST https://huggingface.co/api/repos/create "HTTP/1.1 409 Conflict"
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'257'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:44 GMT'), (b'ETag', b'W/"101-lou5FAaRE514L3oowILrVXIENVM"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc904-777da227696ef67f5ee3566b;5ce3a4c5-46ec-41c3-9f37-1b7903ed568d'), (b'RateLimit', b'"api";r=993;t=178'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 f0dcf75dc85e63a0f758c76303384fe2.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'YF09WMzQequZq6Q802iLWXa1wGsf3v2lrhavetIwoZSiaUJao3hH9Q==')])
+INFO 2026-07-31 16:10:44 _client.py:1025 HTTP Request: POST https://huggingface.co/api/models/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/preupload/main "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/vnd.git-lfs+json; charset=utf-8'), (b'Content-Length', b'1192'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:44 GMT'), (b'ETag', b'W/"4a8-oEeCLnweFF2i7f4ov9YsbPdvulc"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc904-13b92c754fd47f00096cf6eb;3f144855-f4de-4a60-a79b-96f7d899298f'), (b'RateLimit', b'"api";r=992;t=178'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 f0dcf75dc85e63a0f758c76303384fe2.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'lDnjknq35yhNAsILDYb5lqg8kLcX6Vw-u21qGFO00_wg5_Cq0Xnymg==')])
+INFO 2026-07-31 16:10:44 _client.py:1025 HTTP Request: POST https://huggingface.co/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200.git/info/lfs/objects/batch "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:44 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:57 re/_trace.py:47 close.started
+DEBUG 2026-07-31 16:10:57 re/_trace.py:47 close.complete
+DEBUG 2026-07-31 16:10:57 re/_trace.py:47 connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x710667a876e0>
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 start_tls.started ssl_context=<ssl.SSLContext object at 0x7106626cacd0> server_hostname='huggingface.co' timeout=None
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x710661e0fcb0>
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:58 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'280'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:59 GMT'), (b'ETag', b'W/"118-mC1fUoRkRgOtMy9y4hhbpZBIMac"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc912-4e1f7d4544bb34bf7a8ffae7;8c4866f1-9d5e-4583-b7d4-2b220ef55dad'), (b'RateLimit', b'"api";r=990;t=164'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 da5253846842f4efc3e80679e4a7c250.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'fESl8gc8Da7i8ZVQDXWgRvPTI3ZX2uQrlkXMn-RQQpci2-HynnAr0g==')])
+INFO 2026-07-31 16:10:59 _client.py:1025 HTTP Request: POST https://huggingface.co/api/models/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/commit/main "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 409, b'Conflict', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'295'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:59 GMT'), (b'ETag', b'W/"127-WRJlmCeB65lhcT++HAA+x1IbOZc"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc913-267868de1d66099b2063f3f7;61ead295-0a26-4397-b3c5-bab7412d73eb'), (b'RateLimit', b'"api";r=989;t=163'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Error-Message', b'You already created this model repo: coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200'), (b'X-Cache', b'Error from cloudfront'), (b'Via', b'1.1 da5253846842f4efc3e80679e4a7c250.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'9hZHs-_ES6dHL6S4fV6DWSRWlxyRfsGCWgP3iijaV0NuLQFsuu5A7g==')])
+INFO 2026-07-31 16:10:59 _client.py:1025 HTTP Request: POST https://huggingface.co/api/repos/create "HTTP/1.1 409 Conflict"
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'261'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:10:59 GMT'), (b'ETag', b'W/"105-PQodfpDna9lynrdXDdWoSEltSpM"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc913-72c3b29d4562b2b34e90d28e;9ed415e2-4020-48e8-8297-47cdaf5a062f'), (b'RateLimit', b'"api";r=988;t=163'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 da5253846842f4efc3e80679e4a7c250.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'Me67cHUenZL33GV70OcRucvao4E3bfY98J2oIVNNQIslNzLsKZslQg==')])
+INFO 2026-07-31 16:10:59 _client.py:1025 HTTP Request: POST https://huggingface.co/api/models/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/preupload/main "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:10:59 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:11:00 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/vnd.git-lfs+json; charset=utf-8'), (b'Content-Length', b'117'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:11:00 GMT'), (b'ETag', b'W/"75-zp9nm2UBfqsA7MowCe6/Ww9q+4o"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc914-549b273d1f7e493a453f1ca2;0c014eac-427b-4f6b-8d9f-f19b12ce1c02'), (b'RateLimit', b'"api";r=987;t=162'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 da5253846842f4efc3e80679e4a7c250.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'9Jc2W9Bp2YtzkqNJE0DIGUoC7vnEIykisKwiKYqEWYE4XV-ldbKQPQ==')])
+INFO 2026-07-31 16:11:00 _client.py:1025 HTTP Request: POST https://huggingface.co/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200.git/info/lfs/objects/batch "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:11:00 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:11:00 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:11:00 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:11:00 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:11:01 re/_trace.py:47 send_request_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:11:01 re/_trace.py:47 send_request_headers.complete
+DEBUG 2026-07-31 16:11:01 re/_trace.py:47 send_request_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:11:01 re/_trace.py:47 send_request_body.complete
+DEBUG 2026-07-31 16:11:01 re/_trace.py:47 receive_response_headers.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:11:02 re/_trace.py:47 receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'280'), (b'Connection', b'keep-alive'), (b'Date', b'Fri, 31 Jul 2026 16:11:02 GMT'), (b'ETag', b'W/"118-CyBml8AWMYOOkJ8O6Un7CNfUkSw"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a6cc915-54ea31cd0f3eb26d1101ffad;c5ed0fb5-9fed-452c-a23d-f733975e5b73'), (b'RateLimit', b'"api";r=985;t=161'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 da5253846842f4efc3e80679e4a7c250.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ICN57-P5'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'0yqNG4rfM6_u94BGzt1hwNgFEoBq2Pe_kI-poXlSS5PP0mymL4X7nw==')])
+INFO 2026-07-31 16:11:02 _client.py:1025 HTTP Request: POST https://huggingface.co/api/models/coport-uni/FR5_task2_transfer_the_gray_tablets_from_the_brown_bottle_into_another_brown_bottle_200_act_h200/commit/main "HTTP/1.1 200 OK"
+DEBUG 2026-07-31 16:11:02 re/_trace.py:47 receive_response_body.started request=<Request [b'POST']>
+DEBUG 2026-07-31 16:11:02 re/_trace.py:47 receive_response_body.complete
+DEBUG 2026-07-31 16:11:02 re/_trace.py:47 response_closed.started
+DEBUG 2026-07-31 16:11:02 re/_trace.py:47 response_closed.complete
+DEBUG 2026-07-31 16:11:03 re/_trace.py:47 close.started
+DEBUG 2026-07-31 16:11:03 re/_trace.py:47 close.complete
